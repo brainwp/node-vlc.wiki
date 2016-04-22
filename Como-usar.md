@@ -9,6 +9,12 @@ https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-an-ub
 Inicie e configure ambos os servidores (slave e master) com o VLC HTTP:
 https://wiki.videolan.org/Documentation:Modules/http_intf/#VLC_2.0.0_and_later
 
+Depois de habilitada a interface web em ambas as máquinas você precisa somar o IP do Slave no arquivos .hosts do VLC no Master.
+
+Veja tutorial do procedimento completo no link abaixo:
+
+http://www.howtogeek.com/117261/how-to-activate-vlcs-web-interface-control-vlc-from-a-browser-use-any-smartphone-as-a-remote/
+
 ### Faça o download dos arquivos necessários
 
 Faça o download do arquivo ZIP contendo os arquivos: 
