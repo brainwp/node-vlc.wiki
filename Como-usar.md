@@ -17,6 +17,7 @@ https://github.com/brasadesign/node-vlc/archive/master.zip
 Extraia, entre na pasta onde você extraiu e abra o arquivo app.js com um editor de texto:
 
 Edite as variáveis do servidor escravo. Na linha 14, temos:
+
 `var slave_url = 'http://192.168.0.103:8080';`
 
 Coloque o IP do servidor escravo local.
@@ -24,6 +25,7 @@ Coloque o IP do servidor escravo local.
 Depois, faça o mesmo com as variáveis de login e nome de usuario. Sendo que o nome de usuário normalmente é vazio.
 
 Na linha 16, temos:
+
 `var slave_pass = '123456';`
 
 ### Configure a pasta de arquivos 
@@ -33,6 +35,7 @@ Para nosso software funcionar, precisamos ter uma pasta no servidor escravo com 
 Crie essa pasta no local que achar melhor, depois, você precisa abrir o arquivo app.js novamente e editar a linha 17 e editar com o endereço desse pasta no servidor escravo:
 
 No caso do Linux, ficaria por exemplo:
+
 `var slave_dir = '/home/matheus/mp3';`
 
 No Caso Windows:
