@@ -2,7 +2,7 @@
 
 Instale o Node.JS na sua máquina. Abaixo link do tutorial para fazer o procedimento.
 
-[https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-an-ubuntu-14-04-server]
+https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-an-ubuntu-14-04-server
 
 ### Segundo
 
@@ -12,6 +12,7 @@ https://wiki.videolan.org/Documentation:Modules/http_intf/#VLC_2.0.0_and_later
 ### Faça o download dos arquivos necessários
 
 Faça o download do arquivo ZIP contendo os arquivos: 
+
 https://github.com/brasadesign/node-vlc/archive/master.zip
 
 Extraia, entre na pasta onde você extraiu e abra o arquivo app.js com um editor de texto:
