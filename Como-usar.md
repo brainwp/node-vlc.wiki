@@ -37,7 +37,7 @@ Na linha 16, temos:
 
 ### Configure a pasta de arquivos 
 
-Para nosso software funcionar, precisamos ter uma pasta no servidor escravo com todos arquivos a serem reproduzidos.
+Para nosso script funcionar, precisamos ter uma pasta no servidor escravo definida e dentro dela, todos arquivos a serem reproduzidos divididos em sub-pastas por suas categorias: Libras, Legenda, Libras com legendas.
 
 Crie essa pasta no local que achar melhor, depois, você precisa abrir o arquivo app.js novamente e editar a linha 17 e editar com o endereço desse pasta no servidor escravo:
 
