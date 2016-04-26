@@ -37,15 +37,15 @@ Na linha 16, temos:
 
 ### Configure a pasta de arquivos 
 
-Para nosso script funcionar, precisamos ter uma pasta no servidor escravo definida e dentro dela, todos arquivos a serem reproduzidos divididos em sub-pastas por suas categorias: Libras, Legenda, Libras com legendas.
+Para nosso script funcionar, precisamos ter uma pasta no servidor escravo e dentro dela, todos arquivos a serem reproduzidos divididos em sub-pastas por suas categorias: Libras, Legenda, Libras com legendas.
 
-Crie essa pasta no melhor local, depois abra o arquivo app.js novamente e edite a linha 17 com o endereço dessa pasta no servidor escravo:
+Crie essa pasta, depois abra o arquivo app.js novamente e edite a linha 17 com o endereço dessa pasta no servidor escravo.
 
 No caso do Linux, ficaria por exemplo:
 
 `var slave_dir = '/home/matheus/mp3';`
 
-No Caso Windows:
+No caso Windows:
 
 `var slave_dir = 'C:\\Users\\matheus\\Documents\\mp3\\';`
 
