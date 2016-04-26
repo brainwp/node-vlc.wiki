@@ -21,7 +21,7 @@ Faça o download do arquivo ZIP contendo os arquivos:
 
 https://github.com/brasadesign/node-vlc/archive/master.zip
 
-Extraia, entre na pasta onde você extraiu e abra o arquivo app.js com um editor de texto:
+Extraia, entre na pasta onde você extraiu e abra o arquivo app.js com um editor de texto.
 
 Edite as variáveis do servidor escravo. Na linha 14, temos:
 
@@ -57,4 +57,9 @@ No terminal, estando na pasta onde extraiu os arquivos JavaScript, digite o segu
 
 ### Pronto
 
-Agora é só selecionar um arquivo no VLC do servidor master e ele será reproduzido no slave também!
+Agora é só selecionar um arquivo no VLC do servidor master e ele será reproduzido no escravo também.
+
+### Controles de navegação
+
+Foi implementado o "play", "pause", "stop" e o avançar e retroceder. Para pular para um trecho do vídeo pause ele antes clique no local da linha do tempo que deseja ir e depois de "play" novamente.
+
