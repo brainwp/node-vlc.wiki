@@ -39,7 +39,7 @@ Na linha 16, temos:
 
 Para nosso script funcionar, precisamos ter uma pasta no servidor escravo definida e dentro dela, todos arquivos a serem reproduzidos divididos em sub-pastas por suas categorias: Libras, Legenda, Libras com legendas.
 
-Crie essa pasta no local que achar melhor, depois, você precisa abrir o arquivo app.js novamente e editar a linha 17 e editar com o endereço desse pasta no servidor escravo:
+Crie essa pasta no melhor local, depois abra o arquivo app.js novamente e edite a linha 17 com o endereço dessa pasta no servidor escravo:
 
 No caso do Linux, ficaria por exemplo:
 
